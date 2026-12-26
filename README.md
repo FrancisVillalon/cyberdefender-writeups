@@ -10,11 +10,11 @@ To view the writeups more easily, you can read them [here](https://fdv.sh/cyberd
 xychart-beta
     title "Writeups by Category"
     x-axis ["Malware Analysis", "Endpoint Forensics", "Network Forensics", "Threat Hunting"]
-    y-axis "Writeups" 0 --> 10
-    bar [9, 7, 10, 2]
+    y-axis "Writeups" 0 --> 15
+    bar [10, 7, 10, 2]
 ```
 
-**28 writeups** across 4 categories.
+**29 writeups** across 4 categories.
 
 ## Structure
 

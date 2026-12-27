@@ -97,8 +97,7 @@ Take note that the packet number is `88336`.
 
 **Approach:** We already identified the POST request made to read `config.php`. We should follow the HTTP stream and see if the password is stored on the configuration file in plaintext.
 
-Having identified the post request to read `config.php`.
-Let's follow the http stream and see what is returned to the attacker.
+Having identified the post request to read `config.php`, let's follow the http stream and see what is returned to the attacker.
 
 ![](images/d49da8890c65cb23731735ee563e71ff343c220ee4470f886ea003cc3e144710.webp)
 

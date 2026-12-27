@@ -27,7 +27,7 @@ If we inspect the http traffic of `135.143.142.5` we will see that this is likel
 
 __Snippet of traffic from `135.143.142.5`__
 
-However, `111.224.180.128` not only constitutes most of packets captured in this `pcap`. We will see that the traffic he is producing is highly suspicious.
+However, `111.224.180.128` not only constitutes most of the packets captured in this `pcap`, but the traffic he is producing is also highly suspicious.
 
 For instance, if we filter using `ip.addr = 111.224.180.128 && http` we will see that he is producing traffic characteristic of directory enumeration.
 
@@ -121,7 +121,7 @@ __`135.143.142.5` session ID__
 ## Q6  — Exploited Script
 >Identifying which scripts have been exploited is crucial for mitigating vulnerabilities in a web application. What is the name of the script that was exploited by the attacker?
 
-If we continue the inspect the attacker traffic we will see some interesting GET requests being made.
+If we continue to inspect the attacker traffic we will see some interesting GET requests being made.
 
 ![](images/image-582.webp)
 

@@ -26,9 +26,9 @@ Let's also check how this was invoked using `cmdline`.
 
 __Cmdline output showing the suspicious process running from a Temp directory__
 
-We can see from the output that the this process resides in a directory not typical of that of `lsass.exe`. Furthermore, it is running from a `Temp` directory. It is very likely that this program is a malicious executable masquerading as the legitimate `lsass.exe`.
+We can see from the output that this process resides in a directory not typical of that of `lsass.exe`. Furthermore, it is running from a `Temp` directory. It is very likely that this program is a malicious executable masquerading as the legitimate `lsass.exe`.
 
-If we also grep it's PID `2748` we will find that it spawns a `rundll32.exe`. This is characteristic of malware using living off the land techniques to execute malicious DLLs at runtime.
+If we also grep its PID `2748` we will find that it spawns a `rundll32.exe`. This is characteristic of malware using living off the land techniques to execute malicious DLLs at runtime.
 
 ![](images/image-675.webp)
 

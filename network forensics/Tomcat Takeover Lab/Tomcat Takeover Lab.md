@@ -62,7 +62,7 @@ __statistics of filter__
 
 We can see the open ports are `22`,`8009` and `8080`.
 The interesting one here is `8080` as that is a http port.
-If we filter for `http` we can will see when the attacker managed to find the path to the admin panel.
+If we filter for `http` we can see when the attacker managed to find the path to the admin panel.
 
 ![](images/image-636.webp)
 
@@ -147,7 +147,7 @@ We set the following filter, `tcp.flags.push == 1 && ip.src == 14.0.0.120 && !ht
 
 __Filtered packets__
 
-If we inspect the packets we can see that it contains the commands that the attacker was sending. If we click on frame no. `20666` we will see in the exact command that was scheduled by the attacker to establish persistence.
+If we inspect the packets we can see that it contains the commands that the attacker was sending. If we click on frame no. `20666` we will see the exact command that was scheduled by the attacker to establish persistence.
 
 ![](images/image-642.webp)
 

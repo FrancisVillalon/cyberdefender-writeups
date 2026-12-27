@@ -384,7 +384,7 @@ The protocol `smb` as seen in the screenshot of the previous question.
 ## Q8 — Protocol to download malicious files
 >Which protocol did the attacker use to download additional malicious files to the target system?
 
-The attacker created a script on the victim that causes the it to connect back to the attacker on port `8884` and login to an `ftp` server with credentials `1:1` to download malware.
+The attacker created a script on the victim that causes it to connect back to the attacker on port `8884` and login to an `ftp` server with credentials `1:1` to download malware.
 
 Therefore, the protocol is `ftp`.
 

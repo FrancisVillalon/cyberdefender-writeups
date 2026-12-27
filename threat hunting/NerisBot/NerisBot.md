@@ -47,14 +47,14 @@ Which gets us,
 
 __Snippet of search result__
 
-Scrolling down, we will see a server that was connected to using with `http_user_agent` value of `Download`.
-This is not a standard `http_user_agent` and if we look at the `url`s that were accessed. We will see that every `url` is only corresponding to executable files. There was no landing page or any other resources, the endpoint connecting to this server purely just downloaded some files.
+Scrolling down, we will see a server that was connected to with an `http_user_agent` value of `Download`.
+This is not a standard `http_user_agent` and if we look at the `url`s that were accessed, we will see that every `url` is only corresponding to executable files. There was no landing page or any other resources, the endpoint connecting to this server purely just downloaded some files.
 
 ![](images/image-856.webp)
 
 __Suspicious IP__
 
-Furthermore, the naming of the both the endpoints and the resources seem purposefully obfuscated or meaningless which is in stark contrast to the other entries found in our search.
+Furthermore, the naming of both the endpoints and the resources seems purposefully obfuscated or meaningless which is in stark contrast to the other entries found in our search.
 
 In conclusion, this server stands out with the rest of the traffic because not only does it fit the description of the anomaly described in the provided questions, it also used a non-standard user agent and only served executable files to connecting endpoints.
 
@@ -117,7 +117,7 @@ Which gives us,
 
 __unique files transferred__
 
-This shows us unique 5 unique results which is our answer.
+This shows us 5 unique results which is our answer.
 
 **Answer:** `5`
 

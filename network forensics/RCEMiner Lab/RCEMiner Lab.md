@@ -204,7 +204,7 @@ This question is trivially answered by a quick Google search.
 __MITRE ATT&CK Mapping__
 
 Therefore, the answer is `T1071.004`.
-However, let's have a look at how the DNS requests the server was making.
+However, let's have a look at the DNS requests the server was making.
 
 ![](images/image-662.webp)
 

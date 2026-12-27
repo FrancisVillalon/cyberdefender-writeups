@@ -192,8 +192,7 @@ __ELEX output__
 
 ### Automatically Getting Log Files & More (MemProcFS)
 
-As evident from the manual analysis of logs.
-It is a highly involved process just to extract 1 set of logs.
+As evident from the manual analysis of logs, it is a highly involved process just to extract 1 set of logs.
 Luckily, we have a tool that allows us to do all this automatically (and more) which is `MemProcFS`.
 
 To get started we pass the `memory.dmp` to `MemProcFS` through the following command,
@@ -388,8 +387,7 @@ __Ingress Tool Transfer__
 
 **Approach:** Return to the Timeline Explorer search for `Trusted Installer`, sort records by time ascending to reveal file creation events, then search for the dropped executable name to retrieve its MD5 hash.
 
-If we go back to our Timeline Explorer output after searching `Trusted Installer` and sort the records by time ascending.
-We will see the following,
+If we go back to our Timeline Explorer output after searching `Trusted Installer` and sort the records by time ascending, we will see the following,
 
 ![](images/image-751.webp)
 

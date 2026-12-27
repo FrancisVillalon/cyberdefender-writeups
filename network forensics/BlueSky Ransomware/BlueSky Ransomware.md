@@ -181,7 +181,7 @@ The method utilised by the actor to obtain the credentials for initial access is
 
 However, given the pattern of repeated short attempts to the server, it is pointing to a brute force or dictionary attack on the user `sa`.
 We still have one more artifact to analyse which is the windows event logs file.
-This may helps us in this regard but for now we will just focus on reconstructing what we can with the network capture.
+This may help us in this regard but for now we will just focus on reconstructing what we can with the network capture.
 
 ## Execution
 At this point we already know the actor has access to the system as well as a shell.
@@ -414,7 +414,7 @@ After which it base64 decodes two encoded commands which when decoded resolve to
 Invoke-PowerDump | Out-File -FilePath "C:\ProgramData\hashes.txt"
 ```
 
-The first command is because it seems to initiate another download for `Invoke-PowerDump.ps1`.
+The first command seems to initiate another download for `Invoke-PowerDump.ps1`.
 The second command calls `Invoke-PowerDump` and creates a new file `C:\ProgramData\hashes.txt` to receive the output.
 This is really useful to us analyst because it tells us on the system where we can find the exposed hashes.
 

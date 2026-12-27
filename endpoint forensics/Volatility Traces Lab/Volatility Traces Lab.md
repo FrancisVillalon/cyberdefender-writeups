@@ -12,7 +12,7 @@ You have been provided with a memory dump (`memory.dmp`) from the affected syste
 One thing I like to do first for memory forensics is just quickly check the `cmdline`.
 More often than not, this yields some fast and quick wins.
 
-`~/Desktop/Start\ here/Tools/volatility3-develop/vol.py -f ./memory.dmp windows.cmdline
+`~/Desktop/Start\ here/Tools/volatility3-develop/vol.py -f ./memory.dmp windows.cmdline`
 
 ![](images/image-643.webp)
 

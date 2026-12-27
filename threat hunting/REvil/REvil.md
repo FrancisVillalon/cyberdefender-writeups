@@ -36,8 +36,7 @@ Which gives us the following results
 __Results of query__
 
 3 logs are shown as a result and if we look at the `TargetFilename` we find that the `txt` is prefixed by a random short UID.
-The file location is also on `Desktop` and if we aggregate by count on `TargetFilename`,`hostname` and `@timestamp`.
-We will see that the same file was actually dropped into every `Desktop` directory for every user at around the same time on the same endpoint.
+The file location is also on `Desktop` and if we aggregate by count on `TargetFilename`,`hostname` and `@timestamp`, we will see that the same file was actually dropped into every `Desktop` directory for every user at around the same time on the same endpoint.
 
 ![](images/image-801.webp)
 
@@ -53,7 +52,7 @@ Therefore, the answer is `5uizv5660t-readme.txt`
 > After identifying the ransom note, the next step is to pinpoint the source. What's the process ID of the ransomware that's likely involved
 
 We already found the event where the ransom note is dropped.
-We can check what process did by just looking under `event_data`.
+We can check what process did this by just looking under `event_data`.
 Let's reuse our query from the previous question
 
 ```
@@ -122,7 +121,7 @@ If we decode the string we will get the following,
 __Decoding base64 string__
 
 This command deletes every shadow copy snapshot found on the system.
-A shadow copy is a point-in-time snapshot of a volume's data, and by deleting all of them, the ransomware ensures the victim has no built-in means of recovering their data. Thereby, leaving payment of the ransom as the only apparent option.
+A shadow copy is a point-in-time snapshot of a volume's data, and by deleting all of them, the ransomware ensures the victim has no built-in means of recovering their data, thereby leaving payment of the ransom as the only apparent option.
 
 **Answer:** `Get-WmiObject Win32_Shadowcopy | ForEach-Object {$_.Delete();}`
 

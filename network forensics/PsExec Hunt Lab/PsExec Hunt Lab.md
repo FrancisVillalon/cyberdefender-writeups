@@ -182,7 +182,7 @@ All we have to do is filter for the Session Setup Request and Response packets b
 We do this using the filter,
 
 ```
-ip.adder == 10.0.0.130 && ip.addr == 10.0.0.131 && smb2.cmd == 1
+ip.addr == 10.0.0.130 && ip.addr == 10.0.0.131 && smb2.cmd == 1
 ```
 
 Giving us the following,

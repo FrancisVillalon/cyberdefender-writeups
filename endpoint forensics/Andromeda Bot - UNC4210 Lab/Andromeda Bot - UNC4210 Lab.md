@@ -82,13 +82,9 @@ Then we just `sls` the following terms
 
 __Output of `sls`__
 
-There are some potential connections which might be suspicious as they occur over unencrypted channels, for instance
-- `SearchApp.exe` recently closed connection to `13.107.246.62` over port `80` which is not encrypted.
-- `svchost.exe` connected successfully to `34.104.35.123` over port `80` which is also not encrypted
+There is a potential connection which might be suspicious as it occurs over an unencrypted channel: `svchost.exe` connected successfully to `34.104.35.123` over port `80`.
 
-Researching into the `SearchApp.exe` connection to `13.107.246.62` reveals that while it was over an unencrypted channel, it is actually just a connection to the Microsoft and Azure CDN IP address range.
-
-On the other hand, there are ~13800 community entries about `34.104.35.123` stating that this IP was referenced as part of a botnet and has a community score of -4.
+There are ~13800 community entries about `34.104.35.123` stating that this IP was referenced as part of a botnet and has a community score of -4.
 However, all security vendors on VirusTotal did not flag this IP and some community members state that it is a benign update service.
 This disagreement between community reports and vendor verdicts means we cannot rule it out.
 
@@ -152,7 +148,7 @@ __Carving files out__
 Notice how two file types are carved out for each log file.
 One is `vacb` and one is `dat`.
 An easy way of telling which one we want to look at for this use case is really just the size of the file.
-For instance we can see that the `vacb` file is larger than the `dat` file for `Security.evtx`.
+For instance we can see that the `vacb` file is larger than the `dat` file for `System.evtx`.
 Therefore, we want to be analyzing the `vacb` files.
 
 ![](images/image-713.webp)

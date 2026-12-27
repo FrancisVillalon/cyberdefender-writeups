@@ -1,4 +1,4 @@
-#cyberdefender-medium #endpoint-forensics #finished #reviewed
+#endpoint-forensics #cyberdefender-medium #finished #reviewed #strings #virustotal #volatility3
 Published: 2026-07-07
 # Scenario
 A company's security team detected unusual network activity linked to a potential malware infection. As a forensic analyst, your mission is to investigate a memory dump, identify the malicious process, extract artifacts, and uncover Command and Control (C2) communications. Using `Volatility3`, analyze the attack, trace its origin, and provide actionable intelligence.
@@ -187,5 +187,3 @@ __Creation Time__
 
 I successfully completed QBot Blue Team Lab at @CyberDefenders!
 https://cyberdefenders.org/blueteam-ctf-challenges/achievements/francisvil3213/qbot/
-
-#CyberDefenders #CyberSecurity #BlueYard #BlueTeam #InfoSec #SOC #SOCAnalyst #DFIR #CCD #CyberDefender

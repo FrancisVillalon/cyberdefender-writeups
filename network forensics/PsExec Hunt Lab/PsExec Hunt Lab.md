@@ -1,4 +1,4 @@
-#network-forensics #wireshark #cyberdefender-easy #finished #reviewed #CyberDefenders #CyberSecurity #BlueYard #BlueTeam #InfoSec #SOC #SOCAnalyst #DFIR #CCD #CyberDefender
+#network-forensics #cyberdefender-easy #finished #reviewed #wireshark #zui
 Published: 2026-06-23
 
 # Scenario

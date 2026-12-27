@@ -1,4 +1,4 @@
-#network-forensics #cyberdefender-easy #wireshark #network-miner #zui/brim #finished #reviewed 
+#network-forensics #cyberdefender-easy #finished #reviewed #wireshark
 Published: 2026-06-11
 # Scenario
 In recent days, ShopSphere, a prominent online retail platform, has experienced unusual administrative login activity during late-night hours. These logins coincide with an influx of customer complaints about unexplained account anomalies, raising concerns about a potential security breach. Initial observations suggest unauthorized access to administrative accounts, potentially indicating deeper system compromise.
@@ -156,5 +156,3 @@ From the body we can tell that the user is trying to access `/etc/passwd`
 
 I successfully completed RetailBreach Blue Team Lab at @CyberDefenders!
 https://cyberdefenders.org/blueteam-ctf-challenges/achievements/francisvil3213/retailbreach/
- 
-#CyberDefenders #CyberSecurity #BlueYard #BlueTeam #InfoSec #SOC #SOCAnalyst #DFIR #CCD #CyberDefender

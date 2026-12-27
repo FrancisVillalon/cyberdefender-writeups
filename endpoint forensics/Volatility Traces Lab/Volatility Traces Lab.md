@@ -1,4 +1,4 @@
-#volatility3 #endpoint-forensics #cyberdefender-easy #finished #reviewed 
+#endpoint-forensics #cyberdefender-easy #finished #reviewed #volatility3
 Published: 2026-06-17
 # Scenario
 On May 2, 2024, a multinational corporation identified suspicious PowerShell processes on critical systems, indicating a potential malware infiltration. This activity poses a threat to sensitive data and operational integrity.
@@ -113,5 +113,3 @@ Therefore, we can reasonably conclude that the user account linked to these proc
 
 I successfully completed Volatility Traces Blue Team Lab at @CyberDefenders!
 https://cyberdefenders.org/blueteam-ctf-challenges/achievements/francisvil3213/volatility-traces/
- 
-#CyberDefenders #CyberSecurity #BlueYard #BlueTeam #InfoSec #SOC #SOCAnalyst #DFIR #CCD #CyberDefender

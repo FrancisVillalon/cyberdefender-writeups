@@ -1,4 +1,4 @@
-#endpoint-forensics #volatility2 #powershell #shimcache #strings #cyberdefender-medium #reviewed #finished
+#endpoint-forensics #cyberdefender-medium #finished #reviewed #strings #volatility2
 Published: 2026-05-30
 # Scenario
 

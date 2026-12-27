@@ -1,4 +1,4 @@
-#endpoint-forensics #MemProcFS #VirusTotal #EvtxECmd #TimelineExplorer #ZimmermanTools #cyberdefender-medium #finished #reviewed #CyberDefenders #CyberSecurity #BlueYard #BlueTeam #InfoSec #SOC #SOCAnalyst #DFIR #CCD #CyberDefender
+#endpoint-forensics #cyberdefender-medium #finished #reviewed #event-log-explorer #evtxecmd #memprocfs #timeline-explorer #virustotal #volatility3
 Published: 2026-06-26
 
 # Scenario

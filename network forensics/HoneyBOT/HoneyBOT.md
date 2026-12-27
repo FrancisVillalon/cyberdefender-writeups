@@ -1,4 +1,4 @@
-#cyberdefender-medium #zui/brim #wireshark #scdbg #network-forensics #finished #reviewed
+#network-forensics #cyberdefender-medium #finished #reviewed #cyberchef #geolocation.com #objdump #remnux #scdbg #virustotal #wireshark #zui
 Published: 2026-07-04
 # Scenario
 A PCAP analysis exercise highlighting attacker's interactions with honeypots and how automatic exploitation works.. (Note that the IP address of the victim has been changed to hide the true location.)
@@ -464,5 +464,3 @@ The shell codes know where it is in memory by using the `GetPC` technique which 
 
 I successfully completed HoneyBOT Blue Team Lab at @CyberDefenders!
 https://cyberdefenders.org/blueteam-ctf-challenges/achievements/francisvil3213/honeybot/
-
-#CyberDefenders #CyberSecurity #BlueYard #BlueTeam #InfoSec #SOC #SOCAnalyst #DFIR #CCD #CyberDefender

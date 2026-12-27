@@ -1,4 +1,4 @@
-#cyberdefender-easy #threat-hunting #splunk #finished #reviewed
+#threat-hunting #cyberdefender-easy #finished #reviewed #splunk #virustotal
 Published: 2026-07-10
 # Scenario
 Unusual network activity has been detected within a university environment, indicating potential malicious intent. These anomalies, observed six hours ago, suggest the presence of command and control (C2) communications and other harmful behaviors within the network.
@@ -167,5 +167,3 @@ Therefore our answer is `6fbc4d506f4d4e0a64ca09fd826408d3103c1a258c370553583a07a
 
 I successfully completed NerisBot Blue Team Lab at @CyberDefenders!
 https://cyberdefenders.org/blueteam-ctf-challenges/achievements/francisvil3213/nerisbot/
-
-#CyberDefenders #CyberSecurity #BlueYard #BlueTeam #InfoSec #SOC #SOCAnalyst #DFIR #CCD #CyberDefender

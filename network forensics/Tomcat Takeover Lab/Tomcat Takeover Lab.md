@@ -1,4 +1,4 @@
-#wireshark #network-miner #cyberdefender-easy #finished #reviewed 
+#network-forensics #cyberdefender-easy #finished #reviewed #whois #wireshark
 Published: 2026-06-15
 # Scenario
 The SOC team has identified suspicious activity on a web server within the company's intranet. To better understand the situation, they have captured network traffic for analysis. The PCAP file may contain evidence of malicious activities that led to the compromise of the Apache Tomcat web server. Your task is to analyze the PCAP file to understand the scope of the attack.
@@ -164,5 +164,3 @@ The attacker here is setting a reverse shell to run every minute on the machine.
 
 I successfully completed Tomcat Takeover Blue Team Lab at @CyberDefenders!
 https://cyberdefenders.org/blueteam-ctf-challenges/achievements/francisvil3213/tomcat-takeover/
- 
-#CyberDefenders #CyberSecurity #BlueYard #BlueTeam #InfoSec #SOC #SOCAnalyst #DFIR #CCD #CyberDefender

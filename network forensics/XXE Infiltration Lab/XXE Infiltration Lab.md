@@ -1,4 +1,4 @@
-#network-forensics #cyberdefender-easy #wireshark #zui/brim #finished #reviewed
+#network-forensics #cyberdefender-easy #finished #reviewed #wireshark
 Published: 2026-06-11
 # Scenario
 

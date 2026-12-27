@@ -1,4 +1,4 @@
-#endpoint-forensics #volatility3 #hex-dump #byte-offset #cyberdefender-medium #reviewed #finished
+#endpoint-forensics #cyberdefender-medium #finished #reviewed #hxd #volatility3 #whois #xxd
 Published: 2026-05-30
 
 # Scenario
